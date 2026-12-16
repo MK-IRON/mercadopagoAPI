@@ -1,8 +1,17 @@
 const express = require('express');
+const path = require('path');
 const { MercadoPagoConfig, Preference, Payment } = require('mercadopago');
 
 const app = express();
 app.use(express.json());
+
+app.get('/', (req, res) => {
+  res.sendFile(path.join(__dirname, 'index.html'));
+});
+
+app.get('/styles.css', (req, res) => {
+  res.sendFile(path.join(__dirname, 'styles.css'));
+});
 
 const client = new MercadoPagoConfig({
   accessToken: 'APP_USR-8247738156953305-121503-8741db748c3d7cc54531dd55841410c7-3937473600',

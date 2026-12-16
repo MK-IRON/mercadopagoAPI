@@ -1,0 +1,10 @@
+buyer account :
+
+user: TESTUSER951448091937533592
+password: MNPWNzNgSL
+codigo Verificacion:238020
+userr-id: 3937238020
+
+Prender servidor en terminal 
+"node index.js"
+abrir index.html y presionar cualquier boton de cobro
