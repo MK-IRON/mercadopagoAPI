@@ -5,6 +5,8 @@ password: MNPWNzNgSL
 codigo Verificacion:238020
 userr-id: 3937238020
 
+cvv:123
+
 Prender servidor en terminal 
 "node index.js"
 abrir index.html y presionar cualquier boton de cobro
